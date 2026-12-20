@@ -1,0 +1,238 @@
+{
+  "updated_at": "2026-12-21",
+  "fx_usd_cny": 7.25,
+  "currency": "CNY",
+  "items": [
+    {
+      "id": 46,
+      "name": "Claude Pro 官方直充｜月卡｜质保 30 天订阅",
+      "price_cny": 141.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/46"
+    },
+    {
+      "id": 51,
+      "name": "GPT Plus 官方直充｜月卡｜质保 30 天订阅",
+      "price_cny": 120.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/51"
+    },
+    {
+      "id": 84,
+      "name": "GPT Plus 成品号｜月付｜全程订阅与封号质保",
+      "price_cny": 77.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/84"
+    },
+    {
+      "id": 127,
+      "name": "Claude Max｜5x / 20x｜iOS 渠道官方订阅",
+      "price_cny": 780.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/127"
+    },
+    {
+      "id": 152,
+      "name": "ChatGPT Go 官方直充｜月卡",
+      "price_cny": 41.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/152"
+    },
+    {
+      "id": 172,
+      "name": "Canva Pro 团队席位｜年费｜质保 1 年",
+      "price_cny": 85.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/172"
+    },
+    {
+      "id": 213,
+      "name": "GPT 专属邮箱账号｜美国住宅 IP｜质保首登",
+      "price_cny": 8.0,
+      "stock": "支持预订",
+      "url": "https://shop.xzzai.vip/item/213"
+    },
+    {
+      "id": 220,
+      "name": "Codex 实卡接码｜20–80 天有效｜不保证成功率",
+      "price_cny": 12.0,
+      "stock": "支持预订",
+      "url": "https://shop.xzzai.vip/item/220"
+    },
+    {
+      "id": 267,
+      "name": "ChatGPT 5X｜$100 官方充值",
+      "price_cny": 620.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/267"
+    },
+    {
+      "id": 268,
+      "name": "ChatGPT 20X｜$200 官方充值",
+      "price_cny": 990.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/268"
+    },
+    {
+      "id": 269,
+      "name": "ChatGPT Plus 年付｜官方代充值",
+      "price_cny": 1290.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/269"
+    },
+    {
+      "id": 285,
+      "name": "Grok 普通账号｜未开通会员",
+      "price_cny": 6.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/285"
+    },
+    {
+      "id": 348,
+      "name": "ChatGPT 50X｜$500 官方充值",
+      "price_cny": 3070.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/348"
+    },
+    {
+      "id": 378,
+      "name": "YouTube Premium 会员｜月付 CDK",
+      "price_cny": 56.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/378"
+    },
+    {
+      "id": 442,
+      "name": "Muse 成品账号｜20 亿额度｜发货后 1 小时内质保",
+      "price_cny": 7.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/442"
+    },
+    {
+      "id": 488,
+      "name": "Gemini Ultra 成品账号｜5x / 20x｜实付订阅",
+      "price_cny": 318.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/488"
+    },
+    {
+      "id": 489,
+      "name": "Microsoft 365 Plus 成品账号｜12 个月",
+      "price_cny": 18.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/489"
+    },
+    {
+      "id": 499,
+      "name": "Grok · X · Cursor 三合一｜Plus（$8）｜月付",
+      "price_cny": 59.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/499"
+    },
+    {
+      "id": 501,
+      "name": "Grok · X · Cursor 三合一｜Premium（$30）｜月付",
+      "price_cny": 242.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/501"
+    },
+    {
+      "id": 502,
+      "name": "Grok · X · Cursor 三合一｜Super（$100）｜月付",
+      "price_cny": 750.0,
+      "stock": "支持预订",
+      "url": "https://shop.xzzai.vip/item/502"
+    },
+    {
+      "id": 503,
+      "name": "Grok · X · Cursor 三合一｜Ultra（$200）｜月付",
+      "price_cny": 1475.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/503"
+    },
+    {
+      "id": 509,
+      "name": "Google 长效接码｜单次",
+      "price_cny": 12.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/509"
+    },
+    {
+      "id": 510,
+      "name": "Codex 点数充值｜卡密自助",
+      "price_cny": 87.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/510"
+    },
+    {
+      "id": 515,
+      "name": "CapCut Pro 个人版｜月付",
+      "price_cny": 19.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/515"
+    },
+    {
+      "id": 544,
+      "name": "HeyGen Pro｜月付会员账号",
+      "price_cny": 207.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/544"
+    },
+    {
+      "id": 597,
+      "name": "Claude Pro 官方直充成品账号｜月付稳定",
+      "price_cny": 240.0,
+      "stock": "缺货",
+      "url": "https://shop.xzzai.vip/item/597"
+    },
+    {
+      "id": 629,
+      "name": "Google 账号问题处理｜首登扫码 / Antigravity 扫码",
+      "price_cny": 22.4,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/629"
+    },
+    {
+      "id": 701,
+      "name": "Gemini Ultra 代开通｜5x / 20x",
+      "price_cny": 646.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/701"
+    },
+    {
+      "id": 752,
+      "name": "Kling 可灵 AI Standard 账号｜1 个月｜质保 2 天",
+      "price_cny": 47.0,
+      "stock": "一般",
+      "url": "https://shop.xzzai.vip/item/752"
+    },
+    {
+      "id": 769,
+      "name": "美国稳定纯净 IP 代开｜静态独享月付 / 附 Mac+Win 一键配置包｜人工交付",
+      "price_cny": 30.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/769"
+    },
+    {
+      "id": 1039,
+      "name": "Gemini Pro 官方代开通｜自有号充值",
+      "price_cny": 107.0,
+      "stock": "有货",
+      "url": "https://shop.xzzai.vip/item/1039"
+    },
+    {
+      "id": 1084,
+      "name": "Antigravity Ultra 企业 Team 版｜5x 额度｜包首登",
+      "price_cny": 115.0,
+      "stock": "缺货",
+      "url": "https://shop.xzzai.vip/item/1084"
+    },
+    {
+      "id": 1089,
+      "name": "Grok Plus 官充成品账号｜月付",
+      "price_cny": 52.0,
+      "stock": "缺货",
+      "url": "https://shop.xzzai.vip/item/1089"
+    }
+  ]
+}
