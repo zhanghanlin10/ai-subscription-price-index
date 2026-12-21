@@ -2,12 +2,13 @@
 
 整理常见海外 AI 订阅（ChatGPT、Claude、Gemini、Grok、Codex、Canva、Kling 等）的官方美元定价折算、国内常见付款方式对比，以及一份基于实付报价的实时对照表。
 
-- 在线交互费用计算器：<https://www.xzzai.vip/tools/ai-price-index>
-- Clash Verge Rev AI 流量分流 / 链式代理脚本生成器：<https://www.xzzai.vip/tools/us-ip-config>
-- 排错与选型指南：<https://www.xzzai.vip/blog>
+- **AI 订阅组合费用计算器 v2**（场景预设 / USDT vs 支付宝实付切换 / 导出 PNG 报价图）：<https://www.xzzai.vip/tools/ai-price-index?utm_source=github&utm_medium=readme>
+- **15 秒选型诊断 & API 按量 vs 月卡回本计算器**：<https://www.xzzai.vip/tools/ai-plan-finder?utm_source=github&utm_medium=readme>
+- **多端 AI 专属分流配置器**（Clash Verge / Mihomo / Shadowrocket / Surge / Sing-box + 出口 IP 自检）：<https://www.xzzai.vip/tools/us-ip-config?utm_source=github&utm_medium=readme>
+- 排错与选型指南：<https://www.xzzai.vip/blog?utm_source=github&utm_medium=readme>
 - 结构化数据（`llms.txt`）：<https://www.xzzai.vip/llms.txt>
 
-> 更新日期：2026-12-21。汇率基准：`1 USD ≈ 7.25 RMB`（不含海外银行卡货币转换费或地区税费）。
+> 更新日期：2026-12-22（`v2026.12.22`）。汇率基准：`1 USD ≈ 7.25 RMB`（不含海外银行卡货币转换费或地区税费）。
 
 ## 一、核心档位官方价与参考渠道价对比
 
