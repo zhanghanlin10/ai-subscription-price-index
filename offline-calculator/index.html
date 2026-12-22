@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>AI订阅算账与回本计算器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="badge">纯离线工具 · 本地计算不上传</div>
+      <h1>AI 订阅算账 &amp; 回本测算</h1>
+      <p class="subtitle">仅按各大厂官方公开美元标价与 API 单价估算，先算清楚再开会员，避免重复订阅。</p>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="breakeven" role="tab" aria-selected="true">API vs 月卡回本</button>
+      <button class="tab" data-tab="budget" role="tab" aria-selected="false">防重复月度预算</button>
+    </nav>
+
+    <!-- Tab 1: API vs 月卡回本计算器 -->
+    <section id="panel-breakeven" class="panel active">
+      <div class="card">
+        <div class="field">
+          <label for="model-select">主力模型公开 API 参考单价（每百万 Token）</label>
+          <select id="model-select"></select>
+        </div>
+
+        <div class="field">
+          <label>单次对话平均上下文长度</label>
+          <div class="seg" id="ctx-seg">
+            <button type="button" class="seg-btn" data-in="4000" data-out="600">轻度问答<br><small>4K 输入</small></button>
+            <button type="button" class="seg-btn active" data-in="20000" data-out="1500">读文档/编码<br><small>20K 输入</small></button>
+            <button type="button" class="seg-btn" data-in="60000" data-out="2000">大项目排错<br><small>60K 输入</small></button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="row-between">
+            <label for="calls-range">每天有效调用次数</label>
+            <span class="val-pill"><b id="calls-val">25</b> 次/天</span>
+          </div>
+          <input id="calls-range" type="range" min="1" max="80" value="25">
+        </div>
+
+        <div class="field">
+          <div class="row-between">
+            <label for="days-range">每月使用天数</label>
+            <span class="val-pill"><b id="days-val">22</b> 天/月</span>
+          </div>
+          <input id="days-range" type="range" min="1" max="31" value="22">
+        </div>
+
+        <div class="field">
+          <div class="row-between">
+            <label for="fx-input">参考汇率（USD → RMB）</label>
+            <input id="fx-input" class="num-input" type="number" step="0.01" min="5" max="10" value="7.25">
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <span class="kpi-label">API 按量月支出</span>
+          <strong class="kpi-val" id="kpi-api">¥329</strong>
+          <small id="kpi-per-call">单次约 ¥0.60</small>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">官方 $20 标准月卡</span>
+          <strong class="kpi-val" id="kpi-sub20">¥145</strong>
+          <small>约 $20 / 月</small>
+        </div>
+        <div class="kpi accent">
+          <span class="kpi-label">$20 月卡回本线</span>
+          <strong class="kpi-val" id="kpi-be">11 次/天</strong>
+          <small id="kpi-be-note">超过即包月更省</small>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="bar-block">
+          <div class="row-between"><span class="bar-label">API 按量月估算</span><b id="bar-api-txt">¥329</b></div>
+          <div class="bar-track"><div class="bar-fill danger" id="bar-api"></div></div>
+        </div>
+        <div class="bar-block">
+          <div class="row-between"><span class="bar-label">官方 $20 标准档</span><b id="bar-20-txt">¥145</b></div>
+          <div class="bar-track"><div class="bar-fill primary" id="bar-20"></div></div>
+        </div>
+        <div class="bar-block">
+          <div class="row-between"><span class="bar-label">官方 $100 进阶档</span><b id="bar-100-txt">¥725</b></div>
+          <div class="bar-track"><div class="bar-fill muted" id="bar-100"></div></div>
+        </div>
+        <div class="verdict" id="be-verdict"></div>
+        <p class="disclaimer">注：API 单价未计入 Prompt Cache 命中折扣；官方订阅实际额度和费率以各平台官网结算页为准。</p>
+      </div>
+    </section>
+
+    <!-- Tab 2: AI 订阅防重复月度预算表 -->
+    <section id="panel-budget" class="panel">
+      <div class="card">
+        <div class="preset-label">一键套用常见组合</div>
+        <div class="presets">
+          <button type="button" class="chip" data-preset="student">研究生论文季</button>
+          <button type="button" class="chip" data-preset="dev">程序员双模型</button>
+          <button type="button" class="chip" data-preset="light">轻度效率党</button>
+          <button type="button" class="chip ghost" data-preset="clear">清空重选</button>
+        </div>
+      </div>
+
+      <div id="overlap-warn" class="warn-box hidden"></div>
+
+      <div class="plan-list" id="plan-list"></div>
+
+      <div class="card summary-card">
+        <div class="kpi-grid two">
+          <div class="kpi">
+            <span class="kpi-label">预估月支出</span>
+            <strong class="kpi-val" id="sum-mo">¥0</strong>
+            <small id="sum-usd">$0.00 / 月</small>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label">折合年支出（12 个月）</span>
+            <strong class="kpi-val" id="sum-yr">¥0</strong>
+            <small id="sum-count">已选 0 项</small>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn primary" id="btn-export">生成预算清单图</button>
+          <button type="button" class="btn outline" id="btn-copy">复制文字账单</button>
+        </div>
+        <div id="export-wrap" class="export-wrap hidden">
+          <canvas id="card-canvas" width="750" height="900"></canvas>
+          <p class="hint" id="export-hint">长按上方图片可保存，或点击下方下载按钮。</p>
+          <a id="download-link" class="btn outline block" download="ai-budget-plan.png">下载 PNG 图片</a>
+        </div>
+        <p class="disclaimer">提示：以上均为各产品官方公开参考标价（按默认汇率折算），不含税费或银行货币转换费，以官网实时页面为准。</p>
+      </div>
+    </section>
+
+    <footer class="foot">全部运算均在本地设备完成 · 无联网 · 不收集数据</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

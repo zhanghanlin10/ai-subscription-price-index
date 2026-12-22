@@ -100,3 +100,16 @@ python3 scripts/update_prices.py
 ## 声明
 
 本仓库数据用于价格透明对照与技术配置参考。与 OpenAI、Anthropic、Google、xAI、Cursor 等品牌无隶属关系。
+
+
+## Standalone Offline Calculator (`<10 KB`, Zero Dependencies)
+
+A pure client-side HTML/CSS/JS calculator (no CDN, no network requests, no login) is included under [`offline-calculator/`](./offline-calculator/):
+
+- **API vs Monthly Subscription Break-Even Estimator** (Claude Sonnet, GPT, Gemini Pro, Claude Opus public token rates)
+- **Anti-Duplicate Monthly Budget Planner** with overlap warnings and local `<canvas>` PNG export
+
+## Deep-Dive Write-Ups
+
+- DEV.to: [API Pay-As-You-Go vs $20/$100 AI Subscriptions: Break-Even Calculator](https://dev.to/gkbohnfmswid/api-pay-as-you-go-vs-20100-ai-subscriptions-break-even-calculator-1ma3)
+- Hashnode: [Why I Built Zero-Backend AI Cost & Routing Calculators in Pure HTML/JS](https://xzzai-notes.hashnode.dev/why-i-built-zero-backend-ai-cost-routing-calculators-in-pure-html-js)
