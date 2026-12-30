@@ -34,6 +34,16 @@
 | YouTube Premium 个人 | $13.99 (约 ¥101) | ¥56 | [月付 CDK 自助兑换](https://www.xzzai.vip/p/youtube-premium?utm_source=github&utm_medium=readme) |
 | 美国静态纯净 IP（月付） | — | ¥30/月 | [附 Mac/Win 一键链式配置包](https://www.xzzai.vip/p/us-clean-ip?utm_source=github&utm_medium=readme) |
 
+
+## 新增高意图独立商品页（2026-12-30，全站共 20 个 `/p/` 页）
+
+- [GPT Plus 成品号（自行接码预算版 #1114，¥63）](https://www.xzzai.vip/p/chatgpt-plus-budget?utm_source=github&utm_medium=readme)
+- [ChatGPT Go 官方直充月卡（#152，¥41）](https://www.xzzai.vip/p/chatgpt-go?utm_source=github&utm_medium=readme)
+- [Claude Pro 成品账号（#597，¥240）](https://www.xzzai.vip/p/claude-pro-account?utm_source=github&utm_medium=readme)
+- [Gemini Pro 成品账号（#513，¥75）](https://www.xzzai.vip/p/gemini-pro-account?utm_source=github&utm_medium=readme)
+- [Antigravity 接码普邮 / 扫码协助（#777/#629）](https://www.xzzai.vip/p/antigravity-account-fix?utm_source=github&utm_medium=readme)
+- [Canva Pro 团队年费席位（#172，¥85）](https://www.xzzai.vip/p/canva-pro?utm_source=github&utm_medium=readme)
+
 ## 二、常见付款渠道对照
 
 | 渠道 | 门槛 | 常见手续费 | 风险与适用范围 |
@@ -43,7 +53,7 @@
 | USDT（BEP20 / Polygon / TRC20） | 中 | 链上 Gas（BEP20 约 0.05–0.3 USDT） | 大额订单零通道附加费，到账核对精确小数 |
 | 支付宝 / 第三方代充 | 低 | 渠道服务费约 4%–6% | 适合小额试水，关注质保与录屏凭证口径 |
 
-## 三、完整参考报价表（`prices.json`，共 33 项）
+## 三、完整参考报价表（`prices.json`，共 34 项）
 
 | ID | 商品名称 | 标价 | 状态 | 链接 |
 |---:|---|---:|---|---|
@@ -80,3 +90,4 @@
 | `503` | Grok · X · Cursor 三合一｜Ultra（$200）｜月付 | ¥1315 | 有货 | [查看](https://shop.xzzai.vip/item/503) |
 | `269` | ChatGPT Plus 年付｜官方代充值 | ¥1350 | 有货 | [查看](https://shop.xzzai.vip/item/269) |
 | `348` | ChatGPT 50X｜$500 官方充值 | ¥2970 | 有货 | [查看](https://shop.xzzai.vip/item/348) |
+| `777` | 谷歌过了反重力接码和提出rt的普邮【100%通过，不用再扫码，包二扫，三扫（仅下单30 分钟内）】 | ¥46.75 | 已售罄 | [查看](https://shop.xzzai.vip/item/777) |
